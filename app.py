@@ -1,7 +1,7 @@
 import requests
 import gradio as gr
 
-API_KEY = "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"
+API_KEY = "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"
 BASE_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODEL = "openai/gpt-oss-120b:free"
 
